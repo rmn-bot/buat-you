@@ -57,11 +57,6 @@
 }
 
 /* Terapkan animasi dengan delay */
-.title span {
-  opacity: 0;
-  animation: typing 1s ease forwards;
-  animation-delay: var(--delay);
-}
 
 a {
   text-decoration: none;
